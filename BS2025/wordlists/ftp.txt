@@ -1,0 +1,10 @@
+admin
+password
+123456
+ftp
+metasploitable
+msfadmin
+root
+toor
+teste
+12345
